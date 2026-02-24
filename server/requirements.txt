@@ -1,0 +1,8 @@
+bitarray==2.9.2
+bitstring==4.2.1
+bleak
+bleak-winrt==1.2.0
+typing_extensions==4.11.0
+fastapi
+uvicorn[standard]
+
